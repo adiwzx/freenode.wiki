@@ -1,4 +1,4 @@
-adidesign.c
+adidesign.c gitee
 
 http://mtw.so/5SSDLk
 
@@ -8,7 +8,7 @@ http://mtw.so/619qu4
 
 http://mtw.so/5LmQHx
 
-adidesign.r
+adidesign.r gitee
 
 http://mtw.so/6g7EzK
 
